@@ -4,7 +4,7 @@ Dark Alias hides a depth of synthesis capabilities behind a very simple interfac
 
 Without further ado, let’s jump into the first patch example and show you how to start taming this oscillator by bending it in ways you and your listener will both enjoy.
 
-**Before continuing, be sure to download the example patches!** [**Click Me!**](https://github.com/matthewfriedrichs/DarkAliasManual/blob/master/ExamplePatches/DarkAliasExamplePatches.zip "Click Me!")
+**Before continuing, be sure to download the example patches!** [**Click Me!**](https://github.com/matthewfriedrichs/DarkAliasManual/raw/master/ExamplePatches/DarkAliasExamplePatches.zip "Click Me!")
 
 
 ## Patch 1: Big Deturned Saw Stack
